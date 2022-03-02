@@ -21,4 +21,4 @@ The Philippine Higher Education Gender and Development Information System or PHE
 
 Through the collected data, Gender Mainstreaming, Gender Responsive Curricular Program, and Gender Responsive Research Program can be accelerated in its conduct and implementation and streamlined with their respective programs, projects and activities. The system can assist in the policy recommendations of the Commission on Higher Education with regard to gender and development in the higher education institutions.
 
-Please go to the Frequently Asked Questions Section for the answers of your possible questions #frequently-asked-questions
+Please go to the [Frequently Asked Questions](https://github.com/plsGibCoffee/phegadis/wiki/Frequently-Asked-Questions) for the answers to your possible questions
